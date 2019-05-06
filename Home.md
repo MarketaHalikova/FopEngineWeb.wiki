@@ -50,3 +50,17 @@ https://github.com/MarketaHalikova/FopEngineWeb/blob/master/analysis/Use_Cases.d
 .   
 <a name="obrazovky"/>
 ## Návrhy obrazovek
+
+![alt text](https://github.com/MarketaHalikova/FopEngineWeb/blob/master/analysis/images/Login.png "")
+![alt text](https://github.com/MarketaHalikova/FopEngineWeb/blob/master/analysis/images/Projects.png "")
+![alt text](https://github.com/MarketaHalikova/FopEngineWeb/blob/master/analysis/images/Project_view.png "")
+![alt text](https://github.com/MarketaHalikova/FopEngineWeb/blob/master/analysis/images/New_Project.png "")
+![alt text](https://github.com/MarketaHalikova/FopEngineWeb/blob/master/analysis/images/Edit_Header.png "")
+![alt text](https://github.com/MarketaHalikova/FopEngineWeb/blob/master/analysis/images/View_Font.png "")
+![alt text](https://github.com/MarketaHalikova/FopEngineWeb/blob/master/analysis/images/New_Font.png "")
+![alt text](https://github.com/MarketaHalikova/FopEngineWeb/blob/master/analysis/images/New_Edit_Triplet.png "")
+![alt text](https://github.com/MarketaHalikova/FopEngineWeb/blob/master/analysis/images/Generate.png "")
+![alt text](https://github.com/MarketaHalikova/FopEngineWeb/blob/master/analysis/images/Fonts.png "")
+![alt text](https://github.com/MarketaHalikova/FopEngineWeb/blob/master/analysis/images/Deploy.png "")
+![alt text](https://github.com/MarketaHalikova/FopEngineWeb/blob/master/analysis/images/Project_tree.png "")
+![alt text](https://github.com/MarketaHalikova/FopEngineWeb/blob/master/analysis/images/Logs.png "")
